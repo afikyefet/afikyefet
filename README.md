@@ -1,66 +1,50 @@
 # Afik Yefet
 
-**Full-Stack Developer · TypeScript · React · Node.js · NestJS · PostgreSQL**  
-Tel Aviv · B.Sc. Computer Science (evening program, HIT) · Open to full-time roles
+**Full-Stack Developer · Computer Science Student**  
+Tel Aviv · B.Sc. Computer Science, evening program (HIT) · Looking for a student position
 
-[Email](mailto:afik.yefet@gmail.com) · [LinkedIn](https://www.linkedin.com/in/afik-yefet-906757326/) · [GitHub](https://github.com/afikyefet)
+[Email](mailto:afik.yefet@gmail.com) · [LinkedIn](https://www.linkedin.com/in/afik-yefet-906757326/)
 
 ## About
 
-Full-stack developer who ships features end to end: the UI, the service behind it, the database, and the tests. Works AI-native with Claude Code, Codex and Cursor, reviewing every diff.
+I'm a first-year Computer Science student and a full-stack developer with about a year and a half of professional experience.
 
-- **Moveo Group** - one of four core developers on a production operations platform (NestJS, PostgreSQL, React), then a hospital network's live booking site in Angular.
-- **Agilite** - started in customer support, built the tools the team ran on, and was promoted to developer within 7 months as the company's only in-house developer.
-- **Background** - B.Sc. Computer Science in progress (evening program, HIT). Former IDF tank commander. Hebrew and English.
+I've been programming since middle school, when I taught myself Java to write plugins for Minecraft servers. I took a customer support job to get into the industry, built tools that automated parts of the support work, and within seven months the company moved me to a developer role.
 
-## Experience
+What I like most is building tools that solve real problems for the people who use them. I'm looking for a company to stay and grow with.
 
-**Moveo Group** - Full-Stack Developer · Mar 2026 – Oct 2026
-- Turned the operations team's spreadsheets into ~35 built-in reports with Excel export (NestJS, PostgreSQL, Next.js).
-- Shipped the scheduling board's auto-extend feature end to end, with overlap-safe booking limits.
-- Built an in-app support and bug-reporting system with triage, threaded replies and S3 uploads.
-- Cut scheduling-board API payloads by ~72% across 6 endpoints.
-- Wrote ~218 Playwright end-to-end tests and took a failing suite from 2/24 to 36/36 in CI.
+## Work
 
-**Agilite Tactical Gear** - Full-Stack Developer · Aug 2025 – Mar 2026
-- **Gear Builder** - Shopify product configurator on 3 global storefronts; add-on sales up 20%.
-- **Warehouse tool** - React browser extension over the legacy warehouse system; ~90% less manual data entry.
-- **Support agent** - LLM-based RAG chatbot with tool calling into Zendesk and Shopify.
-- **B2B store** - React, TypeScript and Go.
+**Moveo Group** · Full-Stack Developer · Mar 2026 – Oct 2026  
+One of four developers on an internal operations platform for a heavy-equipment rental company (Next.js, NestJS, PostgreSQL).
 
-## Tech
+- Built the scheduling board's end-date and auto-extend feature, screens and server logic.
+- Created an internal tool that connects Monday and GitHub and shows which pull requests are waiting for review, fixes or merge. The team later adopted it.
+- Added a support system inside the product, with reports, attachments and threaded replies.
+- Wrote Playwright end-to-end tests for the scheduling area.
+
+**Agilite Tactical Gear** · Full-Stack Developer · Aug 2025 – Mar 2026  
+The company's only in-house developer. Started there in customer support in Jan 2025.
+
+- Built a Shopify product configurator (JavaScript, Liquid), live on three storefronts.
+- Developed a React browser extension for the warehouse team.
+- Built an LLM-based customer-support chatbot connected to Shopify and Zendesk.
+
+## What I work with
 
 | | |
 |---|---|
-| **Frontend** | React, Next.js, TypeScript, Angular, Zustand, Redux, Tailwind CSS |
-| **Backend** | Node.js, NestJS, Express, REST APIs, Auth0, Redis, Go |
-| **Data & cloud** | PostgreSQL, SQL, BigQuery, AWS S3, Docker |
-| **Testing & tools** | Playwright, Git, GitHub Actions, Turborepo, Azure DevOps |
-| **AI** | Claude Code, Codex, Cursor, LLM / RAG agents, n8n |
+| Languages | TypeScript, JavaScript, Python, Java, SQL |
+| Frontend | React, Next.js, Redux, Tailwind CSS, SCSS |
+| Backend | Node.js, NestJS, Express, REST APIs, PostgreSQL, MongoDB |
+| Tools | Git, Docker, GitHub Actions, Playwright |
 
 ## Projects
 
-- **FluxFill** - Chrome extension to capture, save and reuse UI elements across sites.
-- **Hybet** - real-time poker dashboard (React, Node, WebSockets).
-
-## Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=afikyefet&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afikyefet&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/afikyefet/afikyefet/output/github-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/afikyefet/afikyefet/output/github-snake.svg" width="100%">
-</picture>
-
-<!--
-LeetCode card: unhide once there are 10+ solved problems.
-![LeetCode Stats](https://leetcard.jacoblin.cool/afikyefet?theme=dark&font=Karla&ext=activity)
--->
+- **Doneday** - a Monday clone, my Coding Academy final project, built by a team of three. [Frontend](https://github.com/afikyefet/Doneday-Frontend) · [Backend](https://github.com/afikyefet/Doneday-Backend)
+- **Alarm Timer** - starts a countdown automatically from the alerts in your area, so you know how much time you have to reach shelter. [alarm-timer.com](https://www.alarm-timer.com)
 
 ## Education
 
-- **B.Sc. Computer Science** (in progress) - Holon Institute of Technology, evening program · 2026 – present
-- **Full-Stack Web Development Bootcamp** - Coding Academy · 2024
+- **B.Sc. Computer Science** (first year) - Holon Institute of Technology, evening program · 2026 – present
+- **Full-Stack Bootcamp** - Coding Academy · 2024
